@@ -10,8 +10,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fiza-zahira-835282320/)
 
-📧 **Email:** `fizazahira3@gmail.com` *(click to copy)*
-
 </div>
 
 ---
