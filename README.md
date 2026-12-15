@@ -71,6 +71,17 @@
 
 <table>
 <tr>
+<td colspan="2">
+
+**🔹 [ReMove PK: Home Stroke Rehabilitation Assistant](https://github.com/Fizazahira/remove-ai)**
+
+A webcam-based rehab tool for stroke survivors with hemiparesis. It tracks arm and leg exercises with MediaPipe pose estimation, compares each repetition against the patient's personal baseline, supports resistance exercises with weights, and gives spoken feedback in Urdu and English. Built with a team during the NIAI Training Programme at NetSol Technologies.
+
+`Python` `MediaPipe` `Computer Vision` `React` `Machine Learning`
+
+</td>
+</tr>
+<tr>
 <td width="50%">
 
 **🔹 [Karachi Traffic Route Predictor](https://github.com/Fizazahira/karachi-traffic-predictor)**
