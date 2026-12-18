@@ -16,12 +16,12 @@
 
 ### 👩‍💻 About Me
 
-- 🎓 BS Computer Science student at **GCU Faisalabad** (6th Semester)
-- 🤖 Exploring **AI/ML** — building projects in classification, NLP, and computer vision
-- 🧠 Currently learning Python, Scikit-learn, TensorFlow, and Hugging Face Transformers
-- 🚀 President / Lead Coordinator of my university's **Tech Society** — organizing hackathons & project exhibitions
-- 🌱 Completed a remote internship at **DevelopersHub Corporation**
-- 💬 Ask me about Python, ML basics, or data analysis
+-  BS Computer Science student at **GCU Faisalabad** (7th Semester)
+-  Exploring **AI/ML** — building projects in classification, NLP, and computer vision
+-  Currently learning Python, Scikit-learn, TensorFlow, and Hugging Face Transformers
+-  President / Lead Coordinator of my university's **Tech Society** — organizing hackathons & project exhibitions
+-  Completed a remote internship at **DevelopersHub Corporation**
+-  Ask me about Python, ML basics, or data analysis
 
 ---
 
