@@ -22,6 +22,8 @@
 -  President / Lead Coordinator of my university's **Tech Society** — organizing hackathons & project exhibitions
 -  Completed a remote internship at **DevelopersHub Corporation**
 -  Ask me about Python, ML basics, or data analysis
+-  Email: fizazahira3@gmail.com
+
 
 ---
 
